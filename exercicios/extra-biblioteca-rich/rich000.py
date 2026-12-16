@@ -1,3 +1,3 @@
 from rich import print
 
-print("Olá mundo")
+print("Olá [red]mundo[/]")
