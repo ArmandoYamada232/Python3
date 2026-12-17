@@ -17,7 +17,7 @@ class Gamer:
                 f"Jogos favoritos:\n{"\n".join(self.lista_fav)}", title = self.nick)
         return ficha
 
-g1 = Gamer("Armando", "<Robodoy>")
+g1 = Gamer("Armando", "< Robodoy >")
 g1.add_fav("Red Dead 2")
 g1.add_fav("Dragon Ball budokai Tenkaichi 3")
 console.print(g1.ficha_gamer())
